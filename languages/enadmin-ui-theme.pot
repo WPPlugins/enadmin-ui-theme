@@ -1,0 +1,949 @@
+# Copyright (C) 2026 Enwebs Estudios
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: EnAdmin UI Theme 1.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/enadmin-ui-theme\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-13T03:48:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: enadmin-ui-theme\n"
+
+#. Plugin Name of the plugin
+#: enadmin-ui-theme.php
+#: includes/class-enadmin-ui-settings-page.php:47
+#: includes/class-enadmin-ui-settings-page.php:243
+#: includes/class-enadmin-ui-settings-page.php:711
+msgid "EnAdmin UI Theme"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: enadmin-ui-theme.php
+msgid "https://enwebs.net/free-tools/enadmin-ui-theme"
+msgstr ""
+
+#. Description of the plugin
+#: enadmin-ui-theme.php
+msgid "A modern, professional look for the WordPress admin: icon sidebar with section panel, clean cards and light, dark or automatic mode for every user."
+msgstr ""
+
+#. Author of the plugin
+#: enadmin-ui-theme.php
+msgid "Enwebs Estudios"
+msgstr ""
+
+#. Author URI of the plugin
+#: enadmin-ui-theme.php
+msgid "https://enwebs.net"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:24
+msgid "WordPress logo menu"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:25
+msgid "Site name (link to the site)"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:26
+msgid "Comments"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:27
+msgid "\"New\" menu"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:28
+msgid "Updates"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:29
+msgid "Search (⌘K)"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:33
+msgid "EnSpeed (clear cache)"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:45
+msgid "Welcome panel"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:46
+msgid "At a Glance"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:47
+#: includes/class-enadmin-ui-settings-page.php:134
+msgid "Activity"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:48
+msgid "Quick Draft"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:49
+msgid "WordPress Events and News"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:50
+msgid "Site Health Status"
+msgstr ""
+
+#: includes/class-enadmin-ui-customize.php:110
+msgid "Welcome"
+msgstr ""
+
+#: includes/class-enadmin-ui-modes.php:28
+#: includes/class-enadmin-ui-settings-page.php:394
+#: includes/class-enadmin-ui-settings-page.php:682
+msgid "Light"
+msgstr ""
+
+#: includes/class-enadmin-ui-modes.php:29
+#: includes/class-enadmin-ui-settings-page.php:393
+#: includes/class-enadmin-ui-settings-page.php:683
+msgid "Dark"
+msgstr ""
+
+#: includes/class-enadmin-ui-modes.php:30
+#: includes/class-enadmin-ui-settings-page.php:684
+msgid "Automatic"
+msgstr ""
+
+#: includes/class-enadmin-ui-modes.php:74
+#: includes/class-enadmin-ui-modes.php:76
+msgid "Color mode"
+msgstr ""
+
+#: includes/class-enadmin-ui-modes.php:96
+#: includes/class-enadmin-ui-modes.php:99
+msgid "Admin color mode"
+msgstr ""
+
+#: includes/class-enadmin-ui-modes.php:107
+msgid "Automatic follows the light or dark setting of your device."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:48
+msgid "EnAdmin UI"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:108
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:109
+msgid "Branding"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:110
+msgid "Toolbar"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:111
+msgid "Menu"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:112
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:113
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:114
+msgid "Help"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:128
+msgid "Roles"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:129
+msgid "A different admin for each role"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:130
+msgid "Template, menu and dashboard per role"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:130
+msgid "Hide menus and notices for clients"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:130
+msgid "Login redirect per role"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:131
+msgid "Tools"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:132
+msgid "Admin tools that save you hours"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:133
+msgid "Maintenance and coming soon mode"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:133
+msgid "Announcement banner and notification center"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:133
+msgid "Duplicate posts, list columns and idle sign-out"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:135
+msgid "Know who changed what"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:136
+msgid "Log of logins, posts, plugins and settings"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:136
+msgid "Filters by user and action"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:136
+msgid "Automatic cleanup"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:147
+msgid "Settings"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:148
+msgid "Docs"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:161
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:162
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:163
+msgid "Reset every EnAdmin UI setting to its default value?"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:185
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:244
+msgid "Customize the look of the WordPress admin. Appearance changes preview instantly on this screen."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:248
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:284
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:300
+msgid "Settings imported."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:301
+msgid "The file is not a valid EnAdmin UI export."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:302
+msgid "All settings were reset to their default values."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:334
+msgid "Choose"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:335
+msgid "Remove"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:363
+msgid "Admin theme"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:364
+msgid "Applies the theme and every customization to the admin for all users. Each user can choose light, dark or automatic mode from the toolbar or their profile."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:369
+msgid "Enable the admin theme"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:377
+#: includes/class-enadmin-ui-settings-page.php:395
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:378
+msgid "Preset colors"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:382
+msgid "Custom color"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:386
+msgid "Used for buttons, links, the active menu item and highlights."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:389
+msgid "Icon sidebar"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:407
+msgid "Typography and shape"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:409
+msgid "Font"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:413
+msgid "Inter (included with the plugin)"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:414
+msgid "System font"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:426
+msgid "Rounded corners"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:431
+msgid "Default color mode"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:440
+msgid "For users who have not chosen a mode yet. Your own mode is in the toolbar (top right) and in your profile."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:471
+msgid "Horizontal top menu, full-width content."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:472
+msgid "Floating frosted-glass sidebar over a soft gradient."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:473
+msgid "Clean monochrome look with thin lines."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:474
+msgid "Wide sidebar with labels, ideal for teams and clients."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:475
+msgid "Deep dark interface with vivid glowing accents."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:476
+msgid "Dense layout that shows more data on screen."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:477
+msgid "Pastel colors and extra rounded shapes."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:478
+msgid "Split sidebar with big icons, made for creators."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:500
+#: includes/class-enadmin-ui-settings-page.php:502
+msgid "Template"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:510
+msgid "Icon sidebar with section panel. Included for free."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:520
+msgid "Coming soon"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:538
+msgid "Templates marked Pro are included in Enwebs Suite Pro."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:538
+msgid "See what Pro includes"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:547
+#: includes/class-enadmin-ui-settings-page.php:550
+msgid "Logo"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:550
+msgid "Shown at the top of the icon sidebar. Square image, at least 96 × 96 px. Without a logo the Site Icon is used, or the first letter of the site name."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:551
+msgid "Logo for dark mode (optional)"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:551
+msgid "Used instead of the logo while dark mode is on."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:556
+msgid "Browser tab icon"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:557
+msgid "Admin favicon"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:557
+msgid "Icon shown in the browser tab on admin screens. Leave empty to use the Site Icon."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:560
+msgid "Footer"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:562
+msgid "Footer text"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:563
+msgid "e.g. Managed by My Agency"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:564
+msgid "Replaces \"Thank you for creating with WordPress\" at the bottom of every admin screen."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:568
+msgid "Hide the WordPress version number"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:578
+msgid "Hide toolbar items"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:580
+msgid "Applies to every user on admin screens."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:583
+msgid "Greeting"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:585
+msgid "Greeting before the user name"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:586
+msgid "e.g. Welcome back,"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:587
+msgid "Replaces \"Howdy,\" at the top right. Leave empty to keep the default."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:612
+msgid "Hide menu items for non-administrators"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:613
+msgid "Checked items are hidden from the menu for users who cannot manage options (editors, authors, shop managers…). Administrators always see the full menu. This only tidies the menu: it does not change what a user is allowed to do."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:631
+msgid "Hide dashboard widgets"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:633
+msgid "Hidden for every user."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:636
+msgid "Custom welcome widget"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:638
+msgid "Title"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:639
+msgid "e.g. Welcome to your site"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:642
+msgid "Content"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:644
+msgid "Shown first on the dashboard for every user. Basic HTML (links, bold, lists) is allowed. Leave both fields empty to turn it off."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:667
+msgid "Getting started"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:669
+msgid "Appearance: choose your accent color, the style of the icon sidebar, the font and the rounded corners. Changes preview instantly; click Save changes."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:670
+msgid "Branding: upload your logo (and an optional version for dark mode), the browser tab icon and the footer text."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:671
+msgid "Toolbar, Menu and Dashboard: hide what your team or clients do not need and add your own welcome message."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:672
+msgid "Each user picks light, dark or automatic mode with the icon at the top right of the toolbar, or in their profile."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:676
+msgid "Navigation"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:677
+msgid "The icon sidebar shows every menu item. The section you are working in opens its submenu in the panel next to the icons; for other sections, move the mouse over the icon to see their submenu. On small screens the panel opens on hover too, and on phones WordPress' own menu button is used."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:680
+msgid "Color modes"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:682
+msgid "always light."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:683
+msgid "always dark."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:684
+msgid "follows the light or dark setting of the device, and changes by itself when the device changes."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:686
+msgid "Some screens are built as apps without a dark mode of their own (block editor, site editor, WooCommerce Home and Analytics, Elementor's panel). They always stay light so nothing becomes unreadable; the toolbar and menu keep working as usual."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:689
+msgid "Compatibility"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:690
+msgid "EnAdmin UI Theme only changes how the admin looks: it does not replace WordPress screens, so every plugin keeps working. It has been tested with WooCommerce and Elementor. If a screen of another plugin does not look right, you can fix it from Advanced › Custom CSS or contact support."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:693
+msgid "Troubleshooting"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:694
+msgid "I want to go back to the default WordPress look"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:695
+msgid "Turn off the switch in Appearance and save, or deactivate the plugin. Your settings are kept."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:696
+msgid "Something looks broken and I cannot reach the settings"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:697
+msgid "Add this line to wp-config.php, above \"That's all, stop editing!\". It switches the theme off without deleting anything:"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:698
+msgid "A menu item disappeared"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:699
+msgid "Check Menu: the items you checked there are hidden for users who are not administrators. Administrators always see the full menu."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:700
+msgid "I changed something and nothing happened"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:701
+msgid "Reload the page with Ctrl+F5 (Cmd+Shift+R on Mac). If you use a cache or optimization plugin, clear its cache."
+msgstr ""
+
+#. translators: %s: plugin version number.
+#: includes/class-enadmin-ui-settings-page.php:715
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:721
+msgid "Developed by"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:723
+msgid "Plugin page"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:730
+msgid "Full documentation"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:731
+msgid "Step-by-step guides for every feature, with examples, on our documentation site."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:732
+msgid "Open the documentation"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:738
+msgid "Need help?"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:739
+msgid "Questions, problems or ideas for new features: our support team is here to help."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:740
+msgid "Get support"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:747
+msgid "Enjoying the plugin?"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:748
+msgid "A review on WordPress.org helps other people find it."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:749
+msgid "Leave a review"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:762
+msgid "8+ premium templates"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:762
+msgid "Complete layouts, not just colors: top menu, glass, corporate, neon, compact and more. New templates with every update."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:763
+#: includes/class-enadmin-ui-settings-page.php:846
+msgid "Notification center"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:763
+msgid "Plugin notices and nag banners move into a bell in the toolbar. A clean dashboard, and nothing important gets lost."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:764
+msgid "Menu editor"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:764
+msgid "Drag and drop to reorder, rename items, change icons and create your own links. Different menus per user role."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:765
+msgid "Role profiles"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:765
+msgid "A simple admin for clients and a full one for you: template, menu, toolbar and dashboard per role."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:766
+msgid "Dashboard builder"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:766
+msgid "Widgets with KPIs, WooCommerce sales charts, quick links, notes, videos and contact cards for your clients."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:767
+msgid "Full white label"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:767
+msgid "Hide every WordPress and EnAdmin reference, rename the plugin, custom admin page titles and help tabs."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:768
+msgid "Matching login page"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:768
+msgid "The login screen uses your template, logo and colors automatically."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:769
+msgid "Smart dark mode"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:769
+msgid "Schedule dark mode by time of day, extra fonts and gradients, and dark mode for more plugin screens."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:770
+msgid "Multisite and presets"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:770
+msgid "One configuration for the whole network, and ready-made presets you can apply to any site in one click."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:784
+msgid "Enwebs Suite Pro add-on"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:791
+#: includes/class-enadmin-ui-settings-page.php:808
+#: views/suite.php:44
+msgid "Get Enwebs Suite Pro"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:793
+msgid "Enwebs Suite Pro is a separate plugin. Already bought it? Download it from your account and upload it in Plugins › Add New."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:794
+msgid "Upload plugin"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:806
+msgid "Turn the WordPress admin into your own product"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:807
+msgid "Premium templates, a menu editor, a notification center, role profiles and full white label. The same license also unlocks the Pro features of every other Enwebs plugin you install."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:809
+msgid "Install it next to this plugin and activate your license key on the Enwebs Suite Pro page. Your current settings are kept. Includes automatic updates and priority support."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:833
+msgid "Free and Pro"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:836
+msgid "Free"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:836
+msgid "Pro"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:840
+msgid "Modern template, light, dark and automatic mode"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:841
+msgid "Accent color, sidebar style, font and corners"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:842
+msgid "Logo, favicon, footer and greeting"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:843
+msgid "Hide toolbar items, menu items and dashboard widgets"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:844
+msgid "Export, import and reset settings"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:845
+msgid "Premium templates"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:847
+msgid "Menu editor and role profiles"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:848
+msgid "Dashboard builder and WooCommerce widgets"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:849
+msgid "Full white label and matching login page"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:850
+msgid "Multisite, presets and priority support"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:856
+#: includes/class-enadmin-ui-settings-page.php:857
+msgid "Included"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:856
+msgid "Not included"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:873
+msgid "Export"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:875
+msgid "Download your settings to use them on another site."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:879
+msgid "Download settings"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:884
+msgid "Import"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:890
+msgid "Paste the content of an export file"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:893
+msgid "Import settings"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:900
+msgid "Reset settings"
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:901
+msgid "Puts every option back to its default value. Each user keeps their own color mode."
+msgstr ""
+
+#: includes/class-enadmin-ui-settings-page.php:906
+msgid "Reset"
+msgstr ""
+
+#: views/suite.php:17
+msgid "13 premium admin templates, menu editor, role profiles, dashboard builder and full white label"
+msgstr ""
+
+#: views/suite.php:18
+msgid "Backups to Google Drive, Dropbox, OneDrive and S3, unlimited schedules, encryption and staging sites"
+msgstr ""
+
+#: views/suite.php:19
+msgid "10 more login designs, social login, two-step verification, login modals and login security"
+msgstr ""
+
+#: views/suite.php:20
+msgid "12 email APIs, a backup connection, a full email log with resend and failure alerts"
+msgstr ""
+
+#: views/suite.php:21
+msgid "Delay JavaScript, AVIF images, local Google Fonts, video facades, CDN and Cloudflare"
+msgstr ""
+
+#: views/suite.php:22
+msgid "Cookie scanner, rules by country, consent statistics and more banner designs"
+msgstr ""
+
+#: views/suite.php:23
+msgid "Early firewall, country blocking, IP reputation, file monitoring and instant alerts"
+msgstr ""
+
+#: views/suite.php:24
+msgid "SMS and WhatsApp campaigns with 14 providers, replies inbox and campaigns through email APIs"
+msgstr ""
+
+#: views/suite.php:25
+msgid "Conditional logic, multi-step forms, file and signature fields, webhooks, Mailchimp and Brevo"
+msgstr ""
+
+#: views/suite.php:26
+msgid "Rich results schema, local business, redirects with a 404 log, content analysis and Search Console"
+msgstr ""
+
+#: views/suite.php:27
+msgid "13 more payment gateways, deposits, coupons, SMS reminders, staff and calendar sync"
+msgstr ""
+
+#: views/suite.php:28
+msgid "10 designs, countdown timers, a spin-to-win wheel, A/B tests and advanced targeting"
+msgstr ""
+
+#: views/suite.php:29
+msgid "Goals and funnels, WooCommerce revenue, campaign results and email reports"
+msgstr ""
+
+#: views/suite.php:30
+msgid "Several signers in order, reminders, SMS code and fingerprint checks, payment on signing and recurring invoices"
+msgstr ""
+
+#: views/suite.php:39
+msgid "One license, every Pro feature"
+msgstr ""
+
+#. translators: 1: name of this plugin, 2: number of plugins
+#: views/suite.php:42
+msgid "Enwebs Suite Pro unlocks the Pro features of %1$s and of every other Enwebs plugin you install: %2$d plugins, one license."
+msgstr ""
+
+#: views/suite.php:45
+msgid "Install it next to your Enwebs plugins and activate your license key. Your settings are kept. Includes automatic updates and priority support."
+msgstr ""
+
+#: views/suite.php:45
+msgid "Already bought it? Upload the plugin"
+msgstr ""
+
+#. translators: %s: name of this plugin
+#: views/suite.php:58
+msgid "What Pro adds to %s"
+msgstr ""
+
+#: views/suite.php:71
+msgid "Every Enwebs plugin, one license"
+msgstr ""
+
+#: views/suite.php:72
+msgid "The free plugins are complete on their own. With Enwebs Suite Pro each one you install gets its Pro features, marked with a gold crown in its menu."
+msgstr ""
+
+#: views/suite.php:87
+msgid "This plugin"
+msgstr ""
+
+#: views/suite.php:89
+msgid "Installed"
+msgstr ""
+
+#: views/suite.php:91
+msgid "Get the free plugin"
+msgstr ""
+
+#: views/suite.php:100
+msgid "One price for all of them"
+msgstr ""
+
+#: views/suite.php:101
+msgid "Plans for 1 site, 3 sites or unlimited sites, with updates and support."
+msgstr ""
+
+#: views/suite.php:103
+msgid "See plans"
+msgstr ""
